@@ -90,7 +90,9 @@ export default function Chrome({ children }: { children: React.ReactNode }) {
               ? "本实验室所有平台皆为开放规范与可交互演示。它们示范设计——其底层 AI 运行时为各平台未来的实现工作。"
               : "Every platform in this lab is an open specification and an interactive demo. They demonstrate the design; the underlying AI runtimes are future work for each platform."}
           </div>
-          <div className="md:text-right">
+          <div className="md:text-right flex flex-wrap md:justify-end gap-4">
+            <a href="https://psyverse.fun/pay?src=civlab&sku=sovereign-ai#arsenal" target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">All-81-Kit ($59)</a>
+            <a href="https://psyverse.fun/pay?src=civlab&sku=master" target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">Reality Sovereignty</a>
             <a href="https://psyverse.fun" target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">psyverse.fun</a>
           </div>
         </div>

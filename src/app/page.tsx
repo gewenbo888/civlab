@@ -88,22 +88,22 @@ export default function CivlabHub() {
       </section>
 
       {/* SOVEREIGN INFRASTRUCTURE */}
-      <section className="border-t border-[var(--rule)]">
+      <section id="psyverse-sovereign-funnel" className="border-t border-[var(--rule)]">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-14 md:py-20">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--accent)] mb-2">
-            {lang === "zh" ? "现实主权基础设施 · 创造者实战套件" : "Sovereign Infrastructure · Builder Edition"}
+            {lang === "zh" ? "现实主权基础设施 · 零中介抽成" : "Sovereign Infrastructure · 0% Platform Fee"}
           </div>
           <h2 className="font-display text-3xl md:text-4xl mb-4">
-            {lang === "zh" ? "十个理念平台之外，直接可用的生产级基础设施" : "Ship sovereign AI systems with 0% platform cut."}
+            {lang === "zh" ? "别再让 12% 平台抽成每月吞掉 $400+ 现金流" : "Stop Losing $400+/mo on 12% Platform Fees"}
           </h2>
           <p className="font-body text-sm md:text-base text-[var(--ink-soft)] max-w-3xl leading-relaxed mb-8">
             {lang === "zh"
-              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。"
-              : "Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut."}
+              ? "散买各类 SaaS 与 AI API 每月烧掉 $1,739 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 83 款在线工具后，第 1 步是直接把 81 套自托管 Node/CLI 源码包（$59 对比单买 $1,739 立省 $1,680）与 18 万字《现实主权》数字 OS（¥99 / $29）打包交付，支持 5 链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
+              : "Renting fragmented SaaS & AI APIs drains $1,739 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 83 live tools, step 1 is bundling all 81 self-hosted Node/CLI kits ($59 vs $1,739 — save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29) with 0%-fee 5-chain USDC/USDT, PayPal & WeChat/Alipay checkout."}
           </p>
           <div className="grid md:grid-cols-2 gap-px bg-[var(--rule)] border border-[var(--rule)]">
             <a
-              href="https://psyverse.fun/pay?src=civlab"
+              href="https://psyverse.fun/pay?src=civlab&sku=master"
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-[var(--bg)] hover:bg-[var(--bg-alt)] p-7 transition-colors block"
@@ -120,32 +120,35 @@ export default function CivlabHub() {
                   : "94-page vector PDF + offline Web-Book + Obsidian vault covering sovereign systems and direct settlement."}
               </p>
               <div className="mt-4 font-mono text-xs text-[var(--accent)]">
-                {lang === "zh" ? "前往数字自贩机解锁 →" : "Unlock via psyverse.fun/pay →"}
+                {lang === "zh" ? "直达数字自贩机解锁 →" : "Unlock via psyverse.fun/pay →"}
               </div>
             </a>
             <a
-              href="https://sovereign-ai.psyverse.fun/?src=civlab"
+              href="https://psyverse.fun/pay?src=civlab&sku=sovereign-ai#arsenal"
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-[var(--bg)] hover:bg-[var(--bg-alt)] p-7 transition-colors block"
             >
               <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--accent-2)] mb-2">
-                {lang === "zh" ? "生产套件 · $59 打包（原价 $1,663）" : "PRODUCTION BUNDLE · $59 VS $1,663"}
+                {lang === "zh" ? "生产套件 · $59 打包（原价 $1,739 立省 $1,680）" : "PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)"}
               </div>
               <h3 className="font-display text-2xl mb-2 group-hover:text-[var(--accent-2)] transition-colors">
-                {lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）" : "Sovereign AI Hub (79 Tools · 77 Kits)"}
+                {lang === "zh" ? "Sovereign AI Hub（83 工具 · 81 源码包）" : "Sovereign AI Hub (83 Tools · 81 Kits)"}
               </h3>
               <p className="font-body text-sm text-[var(--ink-soft)] leading-relaxed">
                 {lang === "zh"
-                  ? "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
-                  : "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
+                  ? "83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 秒验解锁。"
+                  : "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
               </p>
               <div className="mt-4 font-mono text-xs text-[var(--accent-2)]">
-                {lang === "zh" ? "进入 Sovereign AI Hub →" : "Open Sovereign AI Hub →"}
+                {lang === "zh" ? "直达 $59 81 件套结账 →" : "Checkout $59 All-81-Kit Bundle →"}
               </div>
             </a>
           </div>
           <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs text-[var(--ink-soft)]">
+            <a href="https://sovereign-ai.psyverse.fun/?src=civlab" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)]">
+              {lang === "zh" ? "Sovereign AI Hub 工具总站 ↗" : "Sovereign AI Hub ↗"}
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=civlab" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)]">
               {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
             </a>
